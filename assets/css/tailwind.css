@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme {
+  --color-orange-50: #fff7ed;
+  --color-orange-100: #ffedd5;
+  --color-orange-200: #fed7aa;
+  --color-orange-300: #fdba74;
+  --color-orange-400: #fb923c;
+  --color-orange-500: #FF6600;
+  --color-orange-600: #ea580c;
+  --color-orange-700: #c2410c;
+  --color-orange-800: #9a3412;
+  --color-orange-900: #7c2d12;
+  --color-orange-950: #431407;
+  
+  --color-primary-50: #fff7ed;
+  --color-primary-100: #ffedd5;
+  --color-primary-200: #fed7aa;
+  --color-primary-300: #fdba74;
+  --color-primary-400: #fb923c;
+  --color-primary-500: #FF6600;
+  --color-primary-600: #ea580c;
+  --color-primary-700: #c2410c;
+  --color-primary-800: #9a3412;
+  --color-primary-900: #7c2d12;
+  --color-primary-950: #431407;
+}
+
+:root {
+  --ui-primary: var(--color-orange-500);
+  --ui-primary-50: var(--color-orange-50);
+  --ui-primary-100: var(--color-orange-100);
+  --ui-primary-200: var(--color-orange-200);
+  --ui-primary-300: var(--color-orange-300);
+  --ui-primary-400: var(--color-orange-400);
+  --ui-primary-500: var(--color-orange-500);
+  --ui-primary-600: var(--color-orange-600);
+  --ui-primary-700: var(--color-orange-700);
+  --ui-primary-800: var(--color-orange-800);
+  --ui-primary-900: var(--color-orange-900);
+  --ui-primary-950: var(--color-orange-950);
+}
+
+.dark {
+  --ui-primary: var(--color-orange-400);
+}

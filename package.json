@@ -1,0 +1,27 @@
+{
+  "name": "recipe-management-system",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/ui": "3.3.7",
+    "motion-v": "^1.7.4",
+    "nuxt": "^3.20.1",
+    "ogl": "^1.0.11",
+    "vue": "^3.5.25",
+    "vue-bits": "^1.1.1",
+    "vue-router": "^4.6.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.17",
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.17"
+  }
+}
